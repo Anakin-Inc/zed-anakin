@@ -13,7 +13,7 @@ const SERVER_PATH: &str = "node_modules/@anakin-io/mcp/dist/cli.js";
 // reviewed extension version shouldn't be able to pull in an unreviewed
 // npm release out from under it. Bump deliberately, alongside a version
 // bump of this extension itself, when @anakin-io/mcp ships something new.
-const PINNED_VERSION: &str = "0.2.1";
+const PINNED_VERSION: &str = "0.4.1";
 
 struct AnakinContextExtension;
 
@@ -37,7 +37,7 @@ impl zed::Extension for AnakinContextExtension {
             zed::npm_install_package(PACKAGE_NAME, PINNED_VERSION)?;
         }
 
-        let settings = ContextServerSettings::for_project("anakin", project)?;
+        let settings = ContextServerSettings::for_project("mcp-server-anakin", project)?;
         let Some(settings) = settings.settings else {
             return Err("missing `anakin_api_key` setting".into());
         };

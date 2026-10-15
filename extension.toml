@@ -1,10 +1,10 @@
-id = "anakin"
-name = "Anakin"
-description = "Web scraping, search, crawling, deep research, and Wire actions across hundreds of popular websites."
+id = "mcp-server-anakin"
+name = "Anakin MCP Server"
+description = "MCP server for Anakin: scrape, crawl, map and search the web, run deep research, and call Wire actions from the Zed Agent Panel."
 version = "0.1.0"
 schema_version = 1
 authors = ["Anakin <engineering@anakin.io>"]
-repository = "https://github.com/Anakin-Inc/zed-anakin-context-server"
+repository = "https://github.com/Anakin-Inc/zed-anakin"
 
-[context_servers.anakin]
-name = "Anakin"
+[context_servers.mcp-server-anakin]
+name = "Anakin MCP Server"
